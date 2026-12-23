@@ -184,3 +184,11 @@
 }
 
 @media(max-width:800px){.compact-heading .page-heading-visual.illustration-8012>img{transform:translateY(-18px) scale(1.65)}.compact-heading .page-en{font-size:clamp(25px,7.5vw,46px);letter-spacing:.02em;white-space:nowrap}}
+
+@media(max-width:800px){
+ .work-grid.works-list-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:30px 16px;}
+ .work-grid.works-list-grid .work-image{height:230px;}
+ .work-grid.works-list-grid .work-card h3{font-size:12px;}
+ .work-grid.works-list-grid .work-meta{font-size:8px;}
+ .compact-heading .page-heading-visual.illustration-8014>img{transform:scale(1.3);}
+}
