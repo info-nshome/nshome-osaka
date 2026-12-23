@@ -1,0 +1,10 @@
+NSHOME Kansai service area map / 2026-11-08
+
+Boundary source: Natural Earth 1:10m admin-1 prefecture boundaries (public domain), Japan subset distributed by Geolonia.
+Data downloaded from: https://docs.geolonia.com/data/prefectures.geojson
+Primary provider explanation: https://docs.geolonia.com/howto/region-select/
+Natural Earth terms: https://www.naturalearthdata.com/about/terms-of-use/
+Natural Earth permits commercial use, modification and redistribution; attribution is not required.
+
+This SVG selects prefectures 25, 26, 27, 28, 29, 30 (Shiga, Kyoto, Osaka, Hyogo, Nara, Wakayama), applies an equirectangular projection with a 35° latitude correction, and places Japanese labels. Boundary coordinates were preserved with SVG coordinate rounding to 0.1px. This is a small-scale illustration, not a survey or navigation map.
+Colors, typography, marker, and decorative background were authored for NSHOME. The marker is an approximate Osaka City base location, not an exact address point. No external fonts, scripts, raster images, or network dependencies.
