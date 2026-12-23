@@ -11,7 +11,7 @@ for(const file of html){
  const relative=path.relative(root,file).replaceAll(path.sep,'/');
  if(relative.startsWith('_next/')||relative.startsWith('google'))continue;
  const route='/'+relative.replace(/index\.html$/,'').replace(/\.html$/,'');
- const excluded=relative==='404.html'||route==='/contact/thanks'||relative.startsWith('_not-found');
+ const excluded=relative==='__forms.html'||relative==='404.html'||route==='/contact/thanks'||relative.startsWith('_not-found');
  let content=readFileSync(file,'utf8');
  if(!excluded&&!content.includes('rel="canonical"'))content=content.replace('</head>',`<link rel="canonical" href="${origin}${route}"/></head>`);
  if(!production){content=content.replace(/<meta[^>]+name="robots"[^>]*>/g,'');content=content.replace('</head>','<meta name="robots" content="noindex, nofollow"/></head>');}

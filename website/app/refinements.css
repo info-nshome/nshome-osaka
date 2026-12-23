@@ -167,3 +167,18 @@
 .workflow-track li:not(:last-child) .workflow-station:before{left:194px;right:auto}
 @media(max-width:1100px) and (min-width:801px){.workflow-track li:not(:last-child) .workflow-station:after{left:118px;width:30px}.workflow-track li:not(:last-child) .workflow-station:before{left:142px}}
 @media(max-width:800px){.page-heading-visual.has-illustration{height:210px}.page-heading-visual.has-illustration>img{width:230px;height:230px}.page-heading-visual.illustration-8012>img{transform:translateY(-36px) scale(1.65)}.workflow-track li:not(:last-child) .workflow-station:after{left:76px;right:auto;width:0;height:20px;top:68px}.workflow-track li:not(:last-child) .workflow-station:before{left:73px;right:auto;top:82px}}
+
+/* Mobile review: compact service title and a clear contact button. */
+@media(max-width:800px){
+ .contact-actions .arrow-link{display:flex;justify-content:space-between;align-items:center;width:100%;min-height:64px;padding:16px 20px;background:#fff;color:var(--deep);border:1px solid #fff;border-radius:4px;font-size:17px;font-weight:600;box-sizing:border-box;}
+ .contact-actions .arrow-link .arrow-box{background:var(--green);color:#fff;border:0;}
+ .contact-actions .arrow-link:hover,.contact-actions .arrow-link:focus-visible{background:#eee7db;color:var(--deep);border-color:#eee7db;}
+ .service-heading .page-heading-content{grid-template-columns:minmax(0,1fr) 100px;gap:0 12px;min-height:0;}
+ .service-heading .page-heading-copy{display:contents;}
+ .service-heading .page-heading-rule{grid-column:1/-1;grid-row:1;}
+ .service-heading .page-en{grid-column:1;grid-row:2;font-size:clamp(30px,8.6vw,54px);}
+ .service-heading h1{grid-column:1;grid-row:3;margin-top:10px;}
+ .service-heading .page-description{grid-column:1/-1;grid-row:4;}
+ .service-heading .page-heading-visual.has-illustration{grid-column:2;grid-row:2/4;width:100px;height:106px;}
+ .service-heading .page-heading-visual.has-illustration>img{width:124px;height:124px;max-width:none;flex-shrink:0;}
+}
