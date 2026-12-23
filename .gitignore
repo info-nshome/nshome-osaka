@@ -1,2 +1,11 @@
 .DS_Store
 screenshots/
+
+.netlify/
+website/node_modules/
+website/.next/
+website/out/
+website/*.tsbuildinfo
+website/next-env.d.ts
+.env*
+release-artifacts/
