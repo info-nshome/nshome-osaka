@@ -27,6 +27,4 @@
 <text x="89.5" y="288.4" text-anchor="middle" fill="#fff" font-family="Hiragino Kaku Gothic ProN, Yu Gothic, sans-serif" font-size="17" font-weight="600">大阪府</text>
 <text x="89.5" y="305.4" text-anchor="middle" fill="#d8dece" font-family="Arial,sans-serif" font-size="8" letter-spacing="2">NSHOME BASE</text>
 <g transform="translate(556 57)" fill="none" stroke="#899782" stroke-width="1"><path d="M0 26V0M-5 8L0 0L5 8"/><text x="0" y="-9" text-anchor="middle" fill="#61715a" stroke="none" font-family="Arial,sans-serif" font-size="10">N</text></g>
-<text x="38" y="516" fill="#304a39" font-family="Arial,sans-serif" font-size="12" letter-spacing="3">KANSAI AREA</text>
-<text x="38" y="537" fill="#73806e" font-family="Hiragino Kaku Gothic ProN,Yu Gothic,sans-serif" font-size="9">大阪・京都・兵庫・滋賀・奈良・和歌山</text>
 </svg>

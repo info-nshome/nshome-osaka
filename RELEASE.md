@@ -15,7 +15,7 @@
 1. website/public/mediaへ写真を追加し、website/lib内の対応設定を編集。
 2. websiteでnpm ci、npm test、npm run buildを実行。
 3. ブランチをpushし、Netlify Deploy PreviewでPC・スマートフォン表示とリンクを確認。
-4. お問い合わせは確認画面から送信し、Gmailで受信を確認する。迷惑メールフォルダーとFormSubmitの初回認証メールも確認。
+4. お問い合わせは確認画面から送信し、Gmailで受信を確認する。迷惑メールフォルダーとNetlifyの通知先確認メールも確認。
 5. mainへ反映すると既存ドメインへ自動公開。本番のHTTPS・各ページ・フォームを確認。
 
 本番の検索許可はNetlifyのCONTEXT=productionで自動生成します。プレビューはnoindexです。DNS変更は通常不要です。
@@ -29,7 +29,7 @@
 
 ## 公開前に確認すること
 
-- フォーム送信とGmail受信（テスト送信はユーザー了承済み）
+- フォーム送信とGmail受信：2026年12月24日、Netlify Formsへの保存・完了表示を確認。ユーザーがGmail正常受信を確認。
 - 代表の会社情報・プライバシーポリシーの最終確認
 - Deploy Previewの成功、画像・リンク・旧URLの確認
 

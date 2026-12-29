@@ -192,3 +192,15 @@
  .work-grid.works-list-grid .work-meta{font-size:8px;}
  .compact-heading .page-heading-visual.illustration-8014>img{transform:scale(1.3);}
 }
+
+/* Yellow accents and progressive scroll reveal. */
+.scroll-marker{background:linear-gradient(#f2cf4b,#f2cf4b) no-repeat left 88%/100% .3em;box-decoration-break:clone;-webkit-box-decoration-break:clone;}
+.scroll-marker.marker-ready{background-size:0% .3em;transition:background-size 1s cubic-bezier(.22,.61,.36,1);}
+.scroll-marker.marker-visible{background-size:100% .3em;}
+.message-emphasis,.company-home-copy strong{font-weight:600;border:0;background:linear-gradient(transparent 72%,#f2cf4b 72%);box-decoration-break:clone;-webkit-box-decoration-break:clone;}
+.contact-band .contact-actions .arrow-link{background:#f2cf4b;color:#243e2e;border:1px solid #f2cf4b;padding:18px 22px;border-radius:4px;}
+.contact-band .contact-actions .arrow-link:hover,.contact-band .contact-actions .arrow-link:focus-visible{background:#ffe27a;color:#243e2e;border-color:#ffe27a;}
+.contact-band .contact-actions .arrow-link .arrow-box{background:transparent;color:#243e2e;}
+.hero-frame .hero-photo{position:absolute;inset:0;opacity:0;transition:opacity 1.2s ease;animation:none;}
+.hero-frame .hero-photo.is-active{opacity:1;}
+@media(prefers-reduced-motion:reduce){.scroll-marker.marker-ready{background-size:100% .3em;transition:none}.hero-frame .hero-photo{transition:none}}

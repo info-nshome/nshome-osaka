@@ -29,7 +29,7 @@ VS Codeの「フォルダーを開く」で、この website フォルダー全�
 - Next.jsの静的書き出し。`npm ci` → `npm run build` で `out/` を生成。
 - Netlifyはルートの `netlify.toml` を読み、websiteをビルド・outを公開。
 - 本番ドメイン： https://nshome-osaka.com
-- フォーム：既存のFormSubmitから info.nshome.osaka@gmail.com へ送信。送信確認・迷惑送信防止・完了ページを実装。
+- フォーム：Netlify Formsに受付内容を保存し、 info.nshome.osaka@gmail.com へ送信。送信確認・迷惑送信防止・完了ページを実装。
 - 写真・施工事例はこのチャットで依頼しても更新できます。
 - プレビューは検索除外。本番ビルドのみ検索公開。
 - 既存ブログとGoogle所有権確認ファイルを保持。旧ページは新URLへ転送。
@@ -43,4 +43,4 @@ VS Codeの「フォルダーを開く」で、この website フォルダー全�
 - 事業紹介ページの「対応範囲とご依頼の流れ」は削除。対応エリアの地図は維持。トップの一般的な流れは維持し、削除した節へのリンクはお問い合わせへ変更。
 - 資格・許認可の掲載なし。未確定の施工体制欄も削除。
 - 見積もり・取引条件の特記なし。無料・保証等を新たに約束する表現は追加しない。
-- Gmailは継続。FormSubmit接続を実装。公開前に実際のGmail受信を確認する。
+- Gmailは継続。Netlify Forms接続を実装。2026年12月24日にユーザーがGmail正常受信を確認。
