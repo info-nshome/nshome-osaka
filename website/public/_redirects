@@ -1,3 +1,7 @@
+/blog /blog-closed.html 404!
+/blog/* /blog-closed.html 404!
+/blog-closed /blog-closed.html 404!
+/blog-closed.html /blog-closed.html 404!
 /index.html / 301!
 /about /company 301!
 /about.html /company 301!
@@ -12,8 +16,6 @@
 /works/wooddeck.html /works/wooddeck 301!
 /works/crosswall.html /works/crosswall 301!
 /works/ceiling-board.html /works/ceiling-board 301!
-/blog/index.html /blog/ 301!
-/blog/kitchen-reform-cost-osaka.html /blog/kitchen-reform-cost-osaka 301!
 /services.html /services 301!
 /company.html /company 301!
 /contact.html /contact 301!
